@@ -127,7 +127,7 @@ If you are not sure whether a use is allowed or needs disclosing, ask before you
 
 ## Acknowledgements 
 
-This webpage was first drafted by Claude Opus 5.5 based on a prior AI policy I had written for a different course. I then edited and reworked the generated draft to my liking except for these Acknowledgements &mdash; which I wrote by hand &mdash; em dashes and all.
+This webpage was first drafted by Claude Opus 5.5 based on a prior AI policy I had written for a different course. I then edited and reworked the generated draft to my liking except for these Acknowledgements which I wrote by hand &mdash; em dashes and all.
 
 ## References
 
